@@ -1,0 +1,9 @@
+﻿pham_vi,phuong_an,so_cap,mae,rmse,bias
+Tất cả giờ đủ cặp,Hybrid,437,17.997956,22.079532,-12.153187
+Tất cả giờ đủ cặp,Khí tượng dự báo,437,17.186462,21.036183,-12.165417
+Tất cả giờ đủ cặp,Khí tượng lịch sử,437,18.043275,22.044157,-10.629928
+Tất cả giờ đủ cặp,OpenWeatherMap,437,16.009908,19.581205,-10.104142
+Cả ba bản tạo trước giờ đích,Hybrid,164,20.183757,25.165121,-17.333059
+Cả ba bản tạo trước giờ đích,Khí tượng dự báo,164,19.445409,24.073633,-16.098609
+Cả ba bản tạo trước giờ đích,Khí tượng lịch sử,164,20.176611,25.157424,-14.205741
+Cả ba bản tạo trước giờ đích,OpenWeatherMap,164,18.570366,23.227222,-15.095122

@@ -1,0 +1,24 @@
+{
+  "window": "vn_calendar_day_00_to_23",
+  "variant": "forecast_weather",
+  "features": [
+    "pm25_latest",
+    "pm25_avg_24h",
+    "pm25_hours_24h",
+    "horizon_hours",
+    "target_hour_vn",
+    "target_day_of_week_vn",
+    "target_month_vn",
+    "wx_temperature_2m",
+    "wx_relative_humidity_2m",
+    "wx_wind_speed_10m",
+    "wx_precipitation"
+  ],
+  "weather_model": "ecmwf_ifs",
+  "gold_hourly_version": 19,
+  "train_from": "2026-10-01",
+  "training_scope": "forecast_cache",
+  "validation_from": "2026-11-01",
+  "test_from": "2026-11-20",
+  "test_through": "2026-12-06"
+}

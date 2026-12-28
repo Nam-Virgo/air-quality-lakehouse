@@ -1,0 +1,6 @@
+﻿nguon,duong_dan,phien_ban_delta,bat_dau,ket_thuc,thoi_diem_doc_utc
+openaq,s3a://air-quality/silver/openaq_air_quality,24,2026-11-29,2026-12-12,2026-12-12T17:32:21.792492+00:00
+openweathermap,s3a://air-quality/gold/air_quality_hourly,23,2026-11-29,2026-12-12,2026-12-12T17:32:21.792492+00:00
+hybrid,s3a://air-quality/gold/pm25_full_day_hybrid_hourly,6,2026-11-29,2026-12-12,2026-12-12T17:32:21.792492+00:00
+forecast_weather,s3a://air-quality/gold/pm25_full_day_forecast_weather_hourly,6,2026-11-29,2026-12-12,2026-12-12T17:32:21.792492+00:00
+historical_weather,s3a://air-quality/gold/pm25_full_day_historical_weather_hourly,6,2026-11-29,2026-12-12,2026-12-12T17:32:21.792492+00:00
